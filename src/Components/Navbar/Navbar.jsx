@@ -3,6 +3,9 @@ import './Navbar.css'
 import Logo from '../../assets/Logo Car.jpg'
 
 const Navbar = () => {
+
+  const [open, setOpen] = useState(false)
+  
   return (
     <div className='nav'>
       <div className='nav-logo'>
@@ -14,7 +17,7 @@ const Navbar = () => {
         ☰
       </div>
 
-      <ul className={`nav-menu ${open ? 'nav-menu-open' : ''}`}> 
+      <ul className={`nav-menu ${open ? 'nav-menu-open' : ''}`}>
         <li>Home</li>
         <li>Listings</li>
         <li>About</li>
